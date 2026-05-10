@@ -198,7 +198,13 @@ const handleDelete = (row) => {
       try {
         await api.delete(`/${row.id}`)
         ElMessage.success('删除成功')
-        fetchUsers()
+        if (isSearchResult.value) {
+          searchResultUser.value = null
+          tableData.value = []
+          searchNotFound.value = true
+        } else {
+          fetchUsers()
+        }
       } catch (error) {
         ElMessage.error('删除失败')
       }
@@ -239,6 +245,11 @@ const submitForm = async () => {
         if (startEdit.value) {
           await api.put(`/${form.id}`, form)
           ElMessage.success('更新成功')
+          if (isSearchResult.value) {
+            const { data } = await api.get(`/${form.id}`)
+            tableData.value = [data]
+            searchResultUser.value = data
+          }
         } else {
           await api.post('', form)
           ElMessage.success('创建成功')

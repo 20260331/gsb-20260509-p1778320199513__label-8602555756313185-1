@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "target_path": "D:\\code\\trae\\gsb\\20260509\\B-673-bug修复-1\\TestM_3",
+  "workspace_path": "D:\\code\\trae\\gsb\\20260509\\B-673-bug修复-1\\TestM_3",
+  "workspace_storage_dir": "C:\\Users\\ch113\\AppData\\Roaming\\Trae CN\\User\\workspaceStorage\\c8abcb5abdc5c3e1598e26c30d624a52",
+  "history_count": 1,
+  "history": [
+    {
+      "inputText": "搜索某个用户后编辑保存，列表里显示的还是旧信息，看不到刚才改的内容。要求编辑成功后能看到最新的数据。修改时保持前后端现有架构分工，使用现有技术栈，代码风格需符合项目既有规范。",
+      "parsedQuery": [
+        "搜索某个用户后编辑保存，列表里显示的还是旧信息，看不到刚才改的内容。要求编辑成功后能看到最新的数据。修改时保持前后端现有架构分工，使用现有技术栈，代码风格需符合项目既有规范。"
+      ],
+      "multiMedia": []
+    }
+  ]
+}
